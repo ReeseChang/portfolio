@@ -10,7 +10,7 @@
 
 **[▶ Watch the 65-second demo](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@867a1ae37091131f3fbd8a76742aa377fb2429a0/nexusbrain/docs/nexusbrain-demo.mp4)** · **[🎧 Hear the voice agent](#the-voice-agent)**
 
-**[🌐 Visit the website](https://nexusbrain-preview-7k3q.vercel.app)** · [How it is built](https://nexusbrain-preview-7k3q.vercel.app/tech.html) · [Test results](https://nexusbrain-preview-7k3q.vercel.app/tests.html) · [Speed report](https://nexusbrain-preview-7k3q.vercel.app/benchmark.html)
+**[🌐 Visit the website](https://nexusbrain-ai.vercel.app)** · [How it is built](https://nexusbrain-ai.vercel.app/tech.html) · [Test results](https://nexusbrain-ai.vercel.app/tests.html) · [Speed report](https://nexusbrain-ai.vercel.app/benchmark.html)
 
 ## What It Is
 
