@@ -27,7 +27,7 @@ One deployment serves many businesses, each with its own flow, prompts, knowledg
 - **95.6% booking success** in end-to-end testing, with **zero** false "you're booked" messages
 - **Real-time voice agent** with interruption handling, semantic turn detection and streaming speech
 - **One engine for every channel**, so a fix to booking logic reaches phone, SMS and web chat together
-- **13,600+ automated tests**, plus secret scanning and type checks in CI
+- **21,000+ automated tests**, run on every push along with secret scanning and type checks
 
 ## Architecture
 
@@ -145,7 +145,7 @@ Deployed to production and running with demo businesses ahead of launch.
 
 ## How It Was Built
 
-**AI-native development, solo, since March 2026.** I own the product, architecture, specs and quality gates, and direct a team of AI coding agents through a test-first workflow: written spec, failing tests, implementation, independent review, then automated checks before release. That is how one person ships and maintains a voice, SMS and web platform with 13,600+ tests.
+**AI-native development, solo, since March 2026.** I own the product, architecture, specs and quality gates, and direct a team of AI coding agents through a test-first workflow: written spec, failing tests, implementation, independent review, then automated checks before release. That is how one person ships and maintains a voice, SMS and web platform with 21,000+ automated tests.
 
 ## Code Access
 
