@@ -21,10 +21,10 @@ Because these systems interact with paid production APIs (Anthropic, OpenAI) or 
 * 👉 **[Read the Deep-Dive Architecture & View Screenshots](./atom-process-engine/README.md)**
 
 ### 3. NexusBrain
-**A multi-tenant, config-driven AI chatbot engine that qualifies leads and books appointments via SMS.**
-* **Core Highlights:** Anti-hallucination code-level state machine gating, Fernet credential encryption at rest, 3-provider fallback cascade, and webhook duplicate guarding.
-* **Tech Stack:** Python, Modal (Serverless), Supabase (pgvector), FastAPI, LangChain, Claude, GoHighLevel CRM.
-* 👉 **[Read the Full System Breakdown](./nexusbrain/README.md)**
+**A multi-tenant AI receptionist engine for phone, SMS and web chat that qualifies leads and books appointments.**
+* **Core Highlights:** One turn engine for phone, SMS and web chat; times and booking status rendered by code instead of the model; policy-gated actions; and a 240-conversation simulated test run with 95.6% of expected bookings made.
+* **Tech Stack:** Python, Modal (Serverless), Supabase (pgvector), LiveKit, Deepgram, Next.js, OpenAI, GoHighLevel, Cal.com.
+* 👉 **[Read the Full System Breakdown & Watch the Demo](./nexusbrain/README.md)**
 
 ---
 
