@@ -8,7 +8,7 @@
 
 ![A lead books a repair in the chat widget](./docs/nexusbrain-chat.gif)
 
-**[▶ Watch the 65-second demo](./docs/nexusbrain-demo.mp4)**
+**[▶ Watch the 65-second demo](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@867a1ae37091131f3fbd8a76742aa377fb2429a0/nexusbrain/docs/nexusbrain-demo.mp4)**
 
 ## What It Is
 
