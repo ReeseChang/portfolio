@@ -21,12 +21,18 @@ Because these systems interact with paid production APIs (Anthropic, OpenAI) or 
 * 👉 **[Read the Deep-Dive Architecture & View Screenshots](./atom-process-engine/README.md)**
 
 ### 3. NexusBrain
-**A multi-tenant AI receptionist engine for phone, SMS and web chat that qualifies leads and books appointments.**
-* **Core Highlights:** Real-time voice agent with interruption handling and semantic turn detection; one engine across phone, SMS and web chat; booking facts rendered by code instead of the model; 95.6% booking success in end-to-end testing.
+**A multi-tenant AI receptionist engine for web chat, SMS and phone that qualifies leads and books appointments.**
+* **Core Highlights:** Real-time voice agent with interruption handling and semantic turn detection; one engine across web chat, SMS and phone; booking facts rendered by code instead of the model; 95.6% booking success in end-to-end testing.
 * **Integrations:** LiveKit, Deepgram, GoHighLevel, Cal.com, Resend, Google Sheets, OpenAI, Groq.
 * **Tech Stack:** Python, Modal (Serverless), Supabase (Postgres + pgvector), LiveKit, Next.js, Vercel.
 * 👉 **[Read the Full System Breakdown & Watch the Demo](./nexusbrain/README.md)**
 * 🌐 **[Visit the Website](https://nexusbrain-ai.vercel.app)**
+
+### 4. Autorun
+**An unattended AI development system: agents plan, build, test and review software from a written backlog.**
+* **Core Highlights:** 473 work items and 500+ hours of run time across three projects; multi-agent roles by cost and risk; rules enforced by code; automatic context resets and recovery.
+* **Tech Stack:** Python, Claude Code, Codex, Git hooks.
+* 👉 **[Read the Full System Breakdown](./autorun/README.md)**
 
 ---
 

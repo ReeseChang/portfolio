@@ -1,6 +1,6 @@
 # NexusBrain
 
-**An AI receptionist engine for phone, SMS and web chat. It qualifies the lead and books the appointment. Built solo.**
+**An AI receptionist engine for web chat, SMS and phone. It qualifies the lead and books the appointment. Built solo.**
 
 `Voice AI` · `LiveKit` · `Deepgram` · `LLM orchestration` · `RAG` · `Multi-tenant SaaS` · `Python` · `Next.js`
 
@@ -14,7 +14,7 @@
 
 ## What It Is
 
-Local service businesses lose jobs when nobody picks up. NexusBrain is built to answer for them by phone, text and website chat. It asks the qualifying questions, answers from the business's own information, and puts a confirmed appointment on the calendar. When someone asks for a person, it hands over and goes quiet.
+Local service businesses lose jobs when nobody picks up. NexusBrain is built to answer for them by website chat, text and phone. It asks the qualifying questions, answers from the business's own information, and puts a confirmed appointment on the calendar. When someone asks for a person, it hands over and goes quiet.
 
 One deployment serves many businesses, each with its own flow, prompts, knowledge base and encrypted credentials. Dental, HVAC and real estate templates exist today. A new industry is a new JSON template, not a new codebase.
 
@@ -26,16 +26,16 @@ One deployment serves many businesses, each with its own flow, prompts, knowledg
 
 - **95.6% booking success** in end-to-end testing, with **zero** false "you're booked" messages
 - **Real-time voice agent** with interruption handling, semantic turn detection and streaming speech
-- **One engine for every channel**, so a fix to booking logic reaches phone, SMS and web chat together
+- **One engine for every channel**, so a fix to booking logic reaches web chat, SMS and phone together
 - **21,000+ automated tests**, run on every push along with secret scanning and type checks
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    V["Phone / voice<br/>LiveKit + Deepgram"] --> E
-    S["SMS<br/>GoHighLevel"] --> E
     W["Website chat<br/>embeddable widget"] --> E
+    S["SMS<br/>GoHighLevel"] --> E
+    V["Phone / voice<br/>LiveKit + Deepgram"] --> E
     M["Email<br/>Resend (pre-release)"] -.-> E
     E["One turn engine"] <--> L["LLM<br/>wording, order, tone"]
     E --> C["Code<br/>times, booking status, opt-outs"]
@@ -137,15 +137,15 @@ Deployed to production and running with demo businesses ahead of launch.
 
 | Part | State |
 |---|---|
+| Website chat and SMS, on the same engine | Deployed |
 | Phone / voice agent | Deployed, with live calls in the browser; phone-line hookup is next |
-| SMS and website chat, on the same engine | Deployed |
 | Client dashboard: leads, conversations, bookings, staff takeover, settings | Deployed, invite-only |
 | Knowledge base from file upload or website import | Deployed |
 | Email conversations, instant text to new leads, tap-to-pick times | Pre-release |
 
 ## How It Was Built
 
-**AI-native development, solo, since March 2026.** I own the product, architecture, specs and quality gates, and direct a team of AI coding agents through a test-first workflow: written spec, failing tests, implementation, independent review, then automated checks before release. That is how one person ships and maintains a voice, SMS and web platform with 21,000+ automated tests.
+**AI-native development, solo, since March 2026.** I own the product, architecture, specs and quality gates, and direct a team of AI coding agents through a test-first workflow: written spec, failing tests, implementation, independent review, then automated checks before release. That is how one person ships and maintains a web chat, SMS and phone platform with 21,000+ automated tests.
 
 ## Code Access
 
