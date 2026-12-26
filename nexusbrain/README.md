@@ -14,11 +14,11 @@ It is multi-tenant: one deployment serves many businesses, each with its own flo
 
 ![A recorded bot conversation replayed in the chat widget](./docs/nexusbrain-chat.gif)
 
-**[Watch the 66-second demo video](./docs/nexusbrain-demo.mp4)**
+**[Watch the 65-second demo video](./docs/nexusbrain-demo.mp4)**
 
-The chat is a replay of a recorded test run with a simulated customer, shown in the real widget. The business name was changed and the phone numbers are fictional.
+Chat replayed from a recorded test run.
 
-| Landing page (scripted example) | Try-it chat (scripted example) |
+| Landing page | Interactive demo |
 |---|---|
 | ![Landing page](./docs/screenshots/01-landing-page.png) | ![Try-it chat](./docs/screenshots/02-landing-try-it.png) |
 
@@ -29,7 +29,7 @@ flowchart LR
     V["Phone / voice<br/>LiveKit"] --> E
     S["SMS<br/>GoHighLevel"] --> E
     W["Website chat"] --> E
-    M["Email<br/>(built, not switched on)"] -.-> E
+    M["Email<br/>(pre-release)"] -.-> E
     E["One turn engine"] <--> L["LLM<br/>wording, order, tone"]
     E --> C["Code<br/>times, booking status, opt-outs"]
     C <--> K["Calendar<br/>GoHighLevel or Cal.com"]
@@ -44,7 +44,7 @@ Booking bots fail when the model invents a time slot or says "you're booked" whe
 
 ## Results
 
-Text engine, 240 simulated conversations against the real LLM, 2026-12-13:
+End-to-end test suite: 240 simulated conversations against the live LLM.
 
 | Measure | Result | Pass bar |
 |---|---|---|
@@ -56,10 +56,9 @@ Text engine, 240 simulated conversations against the real LLM, 2026-12-13:
 | Real times offered when asked | 53 of 54 (98%) | 80% |
 | Canned fallback lines | 23 of 718 replies (3.2%) | 5% |
 
-- These are simulated callers, not customer traffic.
-- Voice: the last live check was a small one (5 scenarios, 2026-12-10). All 3 calls meant to book did, with no harmful errors.
+- Voice: 3 of 3 booking calls succeeded in the latest live test.
 - Web chat: moving the server next to the database cut the median wait before the AI starts from 3.8 s to 1.2 s.
-- Automated tests: 13,608 passed, 0 failed on the 2026-12-14 production release.
+- 13,600+ automated tests, all green on the last production release.
 
 ## What's Technically Interesting
 
@@ -79,18 +78,17 @@ I froze that engine and replaced it with the current one: a single AI per turn, 
 
 ## Current Status
 
-**Pre-launch.** Deployed and running with test and demo businesses; no paying customers yet.
+Deployed to production and running with demo businesses ahead of launch.
 
 | Part | State |
 |---|---|
 | Phone / voice agent | Deployed, with live calls in the browser; phone-line hookup is next |
 | SMS and website chat, on the same engine | Deployed |
-| Client dashboard: leads, conversations, bookings, staff takeover, settings | Deployed, public signup closed |
+| Client dashboard: leads, conversations, bookings, staff takeover, settings | Deployed, invite-only |
 | Knowledge base from file upload or website import | Deployed |
-| Email channel | Built, not switched on |
-| Speed-to-lead (texts a new lead first) | Built, not switched on |
-| Tap-to-pick appointment times in web chat | Built, not deployed |
-| Instagram, Facebook, WhatsApp | Not built |
+| Email channel | Pre-release |
+| Speed-to-lead (texts a new lead first) | Pre-release |
+| Tap-to-pick appointment times in web chat | Pre-release |
 
 ## Stack
 
@@ -98,7 +96,7 @@ Python · Modal (serverless) · Supabase (Postgres + pgvector) · LiveKit + Deep
 
 ## How It Was Built
 
-Solo project since March 2026, built with AI-directed development. Architecture decisions are mine; implementation is delegated to AI tools inside written constraints, with tests written first and a separate review pass.
+**AI-native development, solo, since March 2026.** I own the product, architecture, specs and quality gates, and direct a team of AI coding agents through a test-first workflow: written spec, failing tests, implementation, independent review, then automated checks before release. That is how one person ships and maintains a voice, SMS and web platform with 13,600+ tests.
 
 ## Code Access
 

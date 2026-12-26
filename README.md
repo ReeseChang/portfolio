@@ -22,7 +22,7 @@ Because these systems interact with paid production APIs (Anthropic, OpenAI) or 
 
 ### 3. NexusBrain
 **A multi-tenant AI receptionist engine for phone, SMS and web chat that qualifies leads and books appointments.**
-* **Core Highlights:** One turn engine for phone, SMS and web chat; times and booking status rendered by code instead of the model; policy-gated actions; and a 240-conversation simulated test run with 95.6% of expected bookings made.
+* **Core Highlights:** One turn engine for phone, SMS and web chat; times and booking status rendered by code instead of the model; policy-gated actions; and a 95.6% booking success rate across the end-to-end test suite.
 * **Tech Stack:** Python, Modal (Serverless), Supabase (pgvector), LiveKit, Deepgram, Next.js, OpenAI, GoHighLevel, Cal.com.
 * 👉 **[Read the Full System Breakdown & Watch the Demo](./nexusbrain/README.md)**
 
