@@ -34,6 +34,18 @@ Because these systems interact with paid production APIs (Anthropic, OpenAI) or 
 * **Tech Stack:** Python, Claude Code, Codex, Git hooks.
 * 👉 **[Read the Full System Breakdown](./autorun/README.md)**
 
+### 5. Funnel Engine (in development)
+**A reusable commerce engine for direct-response sales: pages, checkout, one-click upsells, fulfillment, members area and ad tracking.**
+* **Core Highlights:** Server-owned pricing, webhook inbox with database-level deduplication, 3D Secure and declined-card handling on upsells, and access that opens only after confirmed payment. Proven in Stripe test mode; not launched yet.
+* **Tech Stack:** TypeScript, Next.js, Stripe, PostgreSQL, Drizzle, Payload CMS, Better Auth, Resend.
+* 👉 **[Read the Full System Breakdown](./funnel-engine/README.md)**
+
+### 6. Shopify listing to Medusa (in development)
+**A product migration system that imports a Shopify catalog, rewrites copy with AI, and exports drafts to Medusa after human approval.**
+* **Core Highlights:** Resumable import and export jobs, code-checked AI output, human edits that AI never overwrites, a review queue, and role-based access. Runs locally for now.
+* **Tech Stack:** TypeScript, Next.js, Payload CMS, PostgreSQL.
+* 👉 **[Read the Full System Breakdown](./shopify-listing-to-medusa/README.md)**
+
 ---
 
 ## 🔒 Code Review & Access
