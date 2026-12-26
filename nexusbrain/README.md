@@ -8,7 +8,7 @@
 
 ![A lead books a repair in the chat widget](./docs/nexusbrain-chat.gif)
 
-**[▶ Watch the 65-second demo](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@867a1ae37091131f3fbd8a76742aa377fb2429a0/nexusbrain/docs/nexusbrain-demo.mp4)**
+**[▶ Watch the 65-second demo](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@867a1ae37091131f3fbd8a76742aa377fb2429a0/nexusbrain/docs/nexusbrain-demo.mp4)** · **[🎧 Hear the voice agent](#the-voice-agent)**
 
 ## What It Is
 
@@ -48,6 +48,17 @@ Booking bots fail when the model invents a time slot or says "you're booked" whe
 - **Booking truth comes from a ledger.** A booking is confirmed only after the calendar reads it back. An uncertain booking blocks a second one.
 
 ## The Voice Agent
+
+### Hear it
+
+Recorded live test calls. Click to play.
+
+| | | | |
+|---|---|---|---|
+| [![Books a consultation](./docs/voice/1-books-a-consultation.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/1-books-a-consultation.mp4) | [![Answers honestly, still books](./docs/voice/2-answers-honestly.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/2-answers-honestly.mp4) | [![Everything in one breath](./docs/voice/3-everything-in-one-breath.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/3-everything-in-one-breath.mp4) | [![Dental: from hello to booked](./docs/voice/4-dental-booking.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/4-dental-booking.mp4) |
+| [![Follows the caller's lead](./docs/voice/5-follows-the-caller.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/5-follows-the-caller.mp4) | [![Never pushy](./docs/voice/6-never-pushy.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/6-never-pushy.mp4) | [![Respects a stop request](./docs/voice/7-respects-stop.jpg)](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@main/nexusbrain/docs/voice/7-respects-stop.mp4) |  |
+
+### How it works
 
 ```mermaid
 flowchart LR
