@@ -26,6 +26,7 @@ Because these systems interact with paid production APIs (Anthropic, OpenAI) or 
 * **Integrations:** LiveKit, Deepgram, GoHighLevel, Cal.com, Resend, Google Sheets, OpenAI, Groq.
 * **Tech Stack:** Python, Modal (Serverless), Supabase (Postgres + pgvector), LiveKit, Next.js, Vercel.
 * 👉 **[Read the Full System Breakdown & Watch the Demo](./nexusbrain/README.md)**
+* 🌐 **[Visit the Website](https://nexusbrain-preview-7k3q.vercel.app)**
 
 ---
 

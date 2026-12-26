@@ -10,6 +10,8 @@
 
 **[▶ Watch the 65-second demo](https://cdn.jsdelivr.net/gh/ReeseChang/portfolio@867a1ae37091131f3fbd8a76742aa377fb2429a0/nexusbrain/docs/nexusbrain-demo.mp4)** · **[🎧 Hear the voice agent](#the-voice-agent)**
 
+**[🌐 Visit the website](https://nexusbrain-preview-7k3q.vercel.app)** · [How it is built](https://nexusbrain-preview-7k3q.vercel.app/tech.html) · [Test results](https://nexusbrain-preview-7k3q.vercel.app/tests.html) · [Speed report](https://nexusbrain-preview-7k3q.vercel.app/benchmark.html)
+
 ## What It Is
 
 Local service businesses lose jobs when nobody picks up. NexusBrain is built to answer for them by phone, text and website chat. It asks the qualifying questions, answers from the business's own information, and puts a confirmed appointment on the calendar. When someone asks for a person, it hands over and goes quiet.
